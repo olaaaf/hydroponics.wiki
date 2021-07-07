@@ -11,6 +11,7 @@ Settings are stored in a json file, called `settings.json`. The current version 
  "schedule" : {
    "mon": [],
    "tue": [],
+   "wed": [],
    "thu": [],
    "fri": [],
    "sat": [],
